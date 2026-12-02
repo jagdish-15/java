@@ -136,7 +136,7 @@ jobs:
             printf "Processing exercise: %s\n" "$slug"
             printf "========================================\n"
 
-            branch_name="sync-tests/${slug}"
+            branch_name="sync-tests-${slug}"
             git checkout -f -B "$branch_name" "$base_sha"
             git clean -fd exercises/practice
 
