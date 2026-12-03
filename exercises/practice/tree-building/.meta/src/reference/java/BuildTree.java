@@ -12,7 +12,7 @@ class BuildTree {
         ArrayList<Integer> orderedRecordIds = new ArrayList<>();
 
         for (Record record : records) {
-            orderedRecordIds.add(record.getRecordId());
+            orderedRecordIds.dd(record.getRecordId());
         }
 
         for (Record record : records) {
